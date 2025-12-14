@@ -4,11 +4,11 @@ from imread_from_url import imread_from_url
 from yolov8 import YOLOv8
 
 # Initialize yolov8 object detector
-model_path = "models/yolov8m.onnx"
+model_path = "C:\\Users\\Lenovo\\yolov8m.onnx"
 yolov8_detector = YOLOv8(model_path, conf_thres=0.2, iou_thres=0.3)
-
+"https://live.staticflickr.com/13/19041780_d6fd803de0_3k.jpg"
 # Read image
-img_url = "https://live.staticflickr.com/13/19041780_d6fd803de0_3k.jpg"
+img_url = "https://officebanao.com/wp-content/uploads/2025/02/06-1-1024x635.jpg"
 img = imread_from_url(img_url)
 
 # Detect Objects

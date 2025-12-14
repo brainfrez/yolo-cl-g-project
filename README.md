@@ -15,6 +15,7 @@ git clone https://github.com/ibaiGorordo/ONNX-YOLOv8-Object-Detection.git
 cd ONNX-YOLOv8-Object-Detection
 pip install -r requirements.txt
 ```
+model https://github.com/ultralytics/ultralytics?tab=readme-ov-file
 ### ONNX Runtime
 For Nvidia GPU computers:
 `pip install onnxruntime-gpu`
@@ -38,6 +39,8 @@ model.export(format="onnx", imgsz=[480,640])
 # Original YOLOv8 model
 The original YOLOv8 model can be found in this repository: [YOLOv8 Repository](https://github.com/ultralytics/ultralytics)
 - The License of the models is GPL-3.0 license: [License](https://github.com/ultralytics/ultralytics/blob/main/LICENSE)
+
+
 
 # Examples
 
